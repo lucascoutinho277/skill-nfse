@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill de NFS-e</title>
+<meta name="claude:search" content="Página de vendas da Skill de NFS-e, que orienta um agente de IA a preencher e emitir notas de serviço no Portal Nacional. Mostra uma demonstração em vídeo, o que enviar, as etapas, os requisitos, o preço e as perguntas frequentes. Visual azul-escuro com botões laranja. Landing page de produto digital.">
+<meta name="description" content="Um agente de IA preenche o Portal Nacional da NFS-e com os dados que você aprovou, confere o resumo e emite a nota. Pagamento único.">
+<meta property="og:title" content="Skill de NFS-e com agente de IA">
+<meta property="og:description" content="Você aprova os dados. O agente preenche, confere e emite a nota.">
+<meta name="theme-color" content="#132644">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="miolo">
+    <span class="marca"><img src="img/simbolo.svg" alt="" width="36" height="36">Skill de NFS-e</span>
+    <a class="botao menor" data-comprar href="#oferta">Comprar</a>
+  </div>
+</header>
+
+<main>
+<section class="abertura">
+  <div class="miolo hero">
+    <h1>Pare de digitar <span class="nb">NFS-e</span> campo por campo</h1>
+    <figure>
+      <video id="demo" src="img/demo.mp4" poster="img/demo-capa.webp" width="720" height="568" muted loop playsinline preload="metadata" aria-label="Demonstração sem som: o pedido chega, você aprova os dados e o agente preenche cliente, serviço, IBS e CBS e valor no portal, confere e emite a nota"></video>
+      <ol class="etapas" aria-label="Como a skill funciona. Toque em uma etapa para ver no vídeo.">
+        <li><button type="button" data-tempo="0"><b>1</b>Você manda o pedido</button></li>
+        <li><button type="button" data-tempo="3"><b>2</b>Você aprova os dados</button></li>
+        <li><button type="button" data-tempo="7"><b>3</b>O agente preenche</button></li>
+        <li><button type="button" data-tempo="27.2"><b>4</b>Nota emitida</button></li>
+      </ol>
+      <figcaption><span>Etapas 1 e 2 ilustrativas. Etapas 3 e 4 de uma emissão real, em tempo reduzido e com os dados do cliente ocultos.</span><button id="pausa" type="button">Pausar</button></figcaption>
+    </figure>
+    <div class="texto">
+      <p class="chamada">Mande o pedido do jeito que ele chegou, até um print do WhatsApp. Um agente de IA preenche o Portal Nacional com os dados que você aprovar e emite a nota.</p>
+      <a class="botao" data-comprar href="#oferta">Quero a skill por R$&nbsp;<span data-preco>19,90</span></a>
+      <p class="miudo">Pagamento único pela Kiwify, com 7 dias de garantia. Funciona no Claude, com plano pago contratado à parte, e no Chrome do computador.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cinza">
+  <div class="miolo duas">
+    <div>
+      <h2>Comece com o que você já tem</h2>
+      <ul class="lista">
+        <li><strong>Uma nota já emitida.</strong> Ela serve de modelo para os códigos de serviço e as configurações de tributos.</li>
+        <li><strong>O cartão CNPJ.</strong> Identifica a empresa que presta o serviço. Para o escritório, orienta a troca de perfil entre os clientes no portal.</li>
+        <li><strong>O pedido da nota.</strong> Print do WhatsApp, e-mail, documento ou texto colado na conversa.</li>
+      </ul>
+    </div>
+    <figure class="pedido">
+      <div class="recado"><small>Pedido recebido</small><p>Oi! Pode emitir a nota de dezembro? Consultoria em gestão, R$&nbsp;2.400,00, para a Clínica Exemplo. Pagamento por Pix.</p></div>
+      <div class="ficha"><h3>Dados para você aprovar</h3>
+        <dl><dt>Cliente</dt><dd>Clínica Exemplo</dd><dt>Serviço</dt><dd>Consultoria em gestão</dd><dt>Valor</dt><dd>R$&nbsp;2.400,00</dd><dt>Códigos e tributos</dt><dd>Conforme a nota-modelo</dd></dl>
+      </div>
+      <figcaption>Exemplo ilustrativo, com dados fictícios.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="miolo">
+    <h2>O que sai das suas mãos</h2>
+    <p class="intro">Os campos que se repetem em toda nota passam a ser preenchidos pelo agente, com os dados e códigos que você informou.</p>
+    <div class="telas">
+      <article><img src="img/tela-ibs-cbs.webp" width="680" height="300" loading="lazy" alt="Portal com CST 200 e classificação tributária 200052 preenchidos"><h3>Serviço, IBS e CBS</h3><p>Código do serviço, CST e classificação tributária, do jeito que você aprovou.</p></article>
+      <article><img src="img/tela-valor.webp" width="680" height="300" loading="lazy" alt="Portal com o valor do serviço de R$ 1.500,00 preenchido"><h3>Valores e retenções</h3><p>Valor da nota, ISS e demais tributos, sem você redigitar cada um.</p></article>
+      <article><img src="img/tela-conferencia.webp" width="680" height="300" loading="lazy" alt="Prévia dos valores da nota no portal, com o ISSQN calculado"><h3>Conferência antes de emitir</h3><p>O agente é orientado a parar e avisar se o resumo do portal sair diferente do que você aprovou.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cinza">
+  <div class="miolo">
+    <h2>O agente executa, você fica no controle</h2>
+    <ol class="passos">
+      <li><b>Você</b><div><h3>Envia o modelo e o pedido</h3><p>E orienta como a nota deve ser feita, com as regras da sua empresa ou do seu escritório.</p></div></li>
+      <li class="ia"><b>Agente</b><div><h3>Organiza os dados da nota</h3><p>Lê o pedido, segue a nota-modelo e mostra tudo para você conferir.</p></div></li>
+      <li><b>Você</b><div><h3>Corrige, aprova e entra no portal</h3><p>Com o certificado digital da empresa ou com procuração para quem cuida das notas. A senha fica com você.</p></div></li>
+      <li class="ia"><b>Agente</b><div><h3>Preenche, confere e emite</h3><p>Compara o resumo do portal com o que você aprovou. No download, a verificação “Sou humano” é feita por você.</p></div></li>
+    </ol>
+    <div class="centro"><a class="botao" data-comprar href="#oferta">Quero a skill por R$&nbsp;<span data-preco>19,90</span></a></div>
+  </div>
+</section>
+
+<section>
+  <div class="miolo duas topo-alinhado">
+    <div>
+      <h2>Para quem emite notas toda semana</h2>
+      <ul class="lista">
+        <li><strong>Empresas prestadoras de serviço</strong> que emitem as próprias notas.</li>
+        <li><strong>Equipes administrativas, financeiras e operacionais</strong> que cuidam do faturamento.</li>
+        <li><strong>Escritórios de contabilidade</strong> que emitem para os clientes, com procuração.</li>
+      </ul>
+    </div>
+    <div class="requisitos">
+      <h2>Antes de comprar, confira</h2>
+      <p>A skill só funciona se você tiver estes quatro itens:</p>
+      <ul class="lista">
+        <li><strong>Plano pago do Claude.</strong> O plano gratuito não serve. A assinatura é feita direto com a empresa do Claude e não está no preço. O plano Pro custa US$ 20 por mês.</li>
+        <li><strong>Google Chrome no computador.</strong> Não funciona no celular nem em outros navegadores.</li>
+        <li><strong>Acesso ao Emissor Nacional da <span class="nb">NFS-e</span>.</strong> Se a empresa emite só pelo sistema da prefeitura, a skill não serve.</li>
+        <li><strong>Uma nota já emitida ou os códigos fiscais do serviço.</strong> Eles vêm de você ou do seu contador. A skill não decide a tributação.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="miolo duas">
+    <div>
+      <h2>O que você recebe</h2>
+      <ul class="lista">
+        <li><strong>Skill de <span class="nb">NFS-e</span>.</strong> O arquivo com as instruções que o agente segue no portal.</li>
+        <li><strong>Manual de uso.</strong> O passo a passo da instalação até a primeira nota.</li>
+      </ul>
+      <p>O acesso chega no e-mail usado na compra, depois da confirmação do pagamento.</p>
+    </div>
+    <div class="preco">
+      <p>Pagamento único, sem mensalidade da skill</p>
+      <p class="valor"><small>R$</small> <span data-preco>19,90</span></p>
+      <a class="botao" data-comprar href="#oferta">Comprar agora</a>
+      <p class="miudo"><strong>7 dias de garantia.</strong> Se não servir para a sua rotina, peça o reembolso e devolvemos o valor pago pela skill.</p>
+      <p class="miudo">O plano do Claude é contratado à parte.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="miolo estreito">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>O que é uma skill?</summary><p>É um arquivo de instruções que você adiciona à sua conta do Claude. Com ele, o agente sabe quais passos seguir no portal e o que conferir antes de emitir.</p></details>
+    <details><summary>A emissão é toda automática?</summary><p>Não. Você aprova os dados, faz o login e resolve a verificação do portal. O agente cuida do preenchimento, da conferência e da emissão.</p></details>
+    <details><summary>Serve para várias notas no mesmo pedido?</summary><p>Sim. O pedido precisa dizer quantas notas são e trazer o destinatário, o valor e a descrição de cada uma.</p></details>
+    <details><summary>Funciona com cliente pessoa física?</summary><p>Sim. O agente preenche o CPF que você enviou e aprovou.</p></details>
+    <details><summary>Preciso informar minha senha?</summary><p>Não. A skill orienta o agente a não pedir nem guardar senha, PIN ou certificado.</p></details>
+    <details><summary>Ela decide CST, classificação tributária e alíquota?</summary><p>Não. O agente segue a nota-modelo e as suas orientações. Ele pode sugerir, mas quem define e confirma é você ou o contador responsável.</p></details>
+    <details><summary>E se o portal mudar?</summary><p>O agente lê a tela a cada passo, mas uma mudança grande pode exigir ajuste na skill.</p></details>
+    <details><summary>Quem criou a skill?</summary><p>A Estratégia Contábil Digital. É um produto independente, sem vínculo com a empresa do Claude nem com o governo.</p></details>
+    <div class="fecho">
+      <p>O agente executa. Você orienta e mantém o controle.</p>
+      <a class="botao" data-comprar href="#oferta">Quero a skill por R$&nbsp;<span data-preco>19,90</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="miolo">
+    <p>Estratégia Contábil Digital. Produto independente, sem vínculo com a Anthropic, empresa do Claude, nem com o governo. Pagamento e acesso pela Kiwify.</p>
+    <p class="links"><a data-link="privacidade" href="#">Privacidade</a><a data-link="termos" href="#">Termos</a><a data-link="contato" href="#">Contato</a><button id="preferencias" type="button">Preferências de cookies</button></p>
+  </div>
+</footer>
+
+<div id="barra" class="barra" hidden><span>Skill de <span class="nb">NFS-e</span><strong>R$ <span data-preco>19,90</span></strong></span><a class="botao menor" data-comprar href="#oferta">Comprar agora</a></div>
+
+<div id="cookies" class="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Usamos cookies da Meta para medir os anúncios, só se você aceitar. <a data-link="privacidade" href="#">Saiba mais</a></p>
+  <div><button id="recusar" type="button">Recusar</button><button id="aceitar" type="button">Aceitar</button></div>
+</div>
+
+<script src="config.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>
